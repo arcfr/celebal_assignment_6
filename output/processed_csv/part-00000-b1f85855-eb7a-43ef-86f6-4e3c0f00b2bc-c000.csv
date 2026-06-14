@@ -1,0 +1,1085 @@
+Age,Department,Salary,Attrition,IncomeLevel
+41,Sales,5993,Yes,Low
+49,Research & Development,5130,No,Low
+37,Research & Development,2090,Yes,Low
+33,Research & Development,2909,No,Low
+32,Research & Development,3068,No,Low
+59,Research & Development,2670,No,Low
+38,Research & Development,9526,No,Low
+36,Research & Development,5237,No,Low
+35,Research & Development,2426,No,Low
+31,Research & Development,2911,No,Low
+34,Research & Development,2661,No,Low
+32,Research & Development,3298,No,Low
+53,Sales,15427,No,High
+38,Research & Development,3944,No,Low
+36,Sales,3407,Yes,Low
+34,Research & Development,11994,No,High
+34,Research & Development,2960,Yes,Low
+53,Research & Development,19094,No,High
+32,Research & Development,3919,Yes,Low
+42,Sales,6825,No,Low
+44,Research & Development,10248,No,High
+46,Sales,18947,No,High
+33,Research & Development,2496,No,Low
+44,Research & Development,6465,No,Low
+39,Sales,2086,Yes,Low
+43,Research & Development,2645,No,Low
+50,Sales,2683,Yes,Low
+35,Sales,2014,No,Low
+36,Research & Development,3419,No,Low
+33,Sales,5376,No,Low
+35,Research & Development,1951,No,Low
+41,Research & Development,19545,Yes,High
+34,Sales,4568,No,Low
+37,Research & Development,3022,No,Low
+46,Sales,5772,No,Low
+35,Research & Development,2269,No,Low
+48,Research & Development,5381,Yes,Low
+44,Sales,5454,No,Low
+35,Research & Development,9884,No,Low
+33,Research & Development,13458,No,High
+35,Sales,9069,No,Low
+35,Research & Development,4014,No,Low
+31,Research & Development,5915,No,Low
+37,Research & Development,5993,No,Low
+32,Research & Development,6162,No,Low
+38,Research & Development,2406,No,Low
+50,Research & Development,18740,No,High
+59,Sales,7637,No,Low
+36,Research & Development,10096,No,High
+55,Research & Development,14756,No,High
+36,Research & Development,6499,No,Low
+45,Research & Development,9724,No,Low
+35,Research & Development,2194,No,Low
+36,Research & Development,3388,Yes,Low
+59,Sales,5473,No,Low
+31,Research & Development,2501,No,Low
+32,Research & Development,6220,No,Low
+36,Research & Development,3038,No,Low
+31,Research & Development,4424,No,Low
+35,Sales,4312,No,Low
+45,Research & Development,13245,No,High
+37,Research & Development,13664,No,High
+46,Human Resources,5021,No,Low
+35,Research & Development,2859,No,Low
+55,Sales,10239,No,High
+38,Research & Development,5329,No,Low
+34,Research & Development,4325,No,Low
+56,Research & Development,7260,No,Low
+51,Research & Development,2075,No,Low
+46,Sales,9619,Yes,Low
+40,Research & Development,13503,No,High
+51,Sales,5441,No,Low
+46,Research & Development,10673,No,High
+32,Sales,5010,No,Low
+54,Research & Development,13549,No,High
+58,Sales,13872,No,High
+44,Research & Development,2042,No,Low
+37,Human Resources,2073,Yes,Low
+32,Research & Development,2956,No,Low
+34,Research & Development,4809,No,Low
+37,Research & Development,5163,No,Low
+59,Human Resources,18844,No,High
+50,Research & Development,18172,No,High
+51,Research & Development,7484,No,Low
+34,Research & Development,6074,Yes,Low
+54,Human Resources,17328,No,High
+34,Research & Development,4505,No,Low
+37,Sales,7428,No,Low
+34,Research & Development,11631,No,High
+36,Sales,9738,No,Low
+36,Research & Development,2835,No,Low
+43,Sales,16959,No,High
+33,Sales,6146,No,Low
+56,Research & Development,4963,Yes,Low
+51,Research & Development,19537,No,High
+31,Sales,6172,Yes,Low
+58,Research & Development,10312,Yes,High
+49,Research & Development,6567,No,Low
+43,Research & Development,4739,No,Low
+50,Sales,9208,No,Low
+31,Sales,4559,Yes,Low
+41,Sales,8189,No,Low
+36,Research & Development,4941,No,Low
+51,Research & Development,10650,Yes,High
+39,Sales,5902,No,Low
+32,Research & Development,4200,Yes,Low
+45,Research & Development,3452,No,Low
+38,Research & Development,4317,No,Low
+32,Sales,4668,No,Low
+41,Research & Development,17181,No,High
+41,Research & Development,2238,No,Low
+40,Research & Development,5605,No,Low
+35,Sales,7295,No,Low
+53,Sales,2306,No,Low
+45,Research & Development,2348,No,Low
+32,Sales,8998,No,Low
+51,Research & Development,6132,No,Low
+58,Research & Development,3346,No,Low
+40,Sales,10855,No,High
+34,Sales,2231,No,Low
+57,Research & Development,9439,No,Low
+50,Research & Development,19926,No,High
+41,Research & Development,2451,No,Low
+38,Sales,8686,No,Low
+32,Research & Development,3038,No,Low
+36,Research & Development,2088,No,Low
+45,Sales,5006,No,Low
+56,Research & Development,4257,No,Low
+33,Research & Development,2500,No,Low
+46,Sales,10453,No,High
+38,Research & Development,2288,No,Low
+31,Research & Development,3929,No,Low
+34,Research & Development,2311,No,Low
+41,Sales,3140,Yes,Low
+50,Research & Development,3690,No,Low
+53,Research & Development,4450,No,Low
+33,Research & Development,2756,No,Low
+40,Research & Development,19033,No,High
+55,Research & Development,18722,No,High
+34,Research & Development,9547,No,Low
+51,Research & Development,13734,No,High
+52,Research & Development,19999,No,High
+35,Research & Development,5916,Yes,Low
+43,Research & Development,2089,No,Low
+45,Research & Development,16792,No,High
+37,Research & Development,3564,No,Low
+35,Research & Development,4425,No,Low
+42,Research & Development,5265,No,Low
+38,Research & Development,6553,No,Low
+38,Research & Development,6261,No,Low
+49,Research & Development,6804,No,Low
+34,Research & Development,3815,No,Low
+40,Research & Development,2741,No,Low
+38,Research & Development,6673,Yes,Low
+36,Research & Development,2153,No,Low
+40,Research & Development,4876,No,Low
+46,Research & Development,9396,No,Low
+32,Sales,10400,Yes,High
+51,Research & Development,12490,No,High
+41,Sales,13591,No,High
+45,Sales,8865,No,Low
+54,Sales,5940,No,Low
+36,Research & Development,5914,No,Low
+33,Research & Development,2622,No,Low
+37,Research & Development,12185,No,High
+38,Sales,10609,No,High
+31,Research & Development,4345,No,Low
+59,Research & Development,2177,No,Low
+37,Sales,2793,No,Low
+35,Sales,8789,No,Low
+52,Research & Development,3212,No,Low
+42,Research & Development,19232,No,High
+59,Human Resources,2267,No,Low
+50,Sales,19517,No,High
+33,Research & Development,2436,Yes,Low
+43,Sales,16064,No,High
+33,Research & Development,2707,Yes,Low
+52,Sales,19068,No,High
+32,Sales,3931,No,Low
+32,Research & Development,3730,Yes,Low
+39,Research & Development,2232,No,Low
+32,Sales,4465,No,Low
+41,Research & Development,3072,No,Low
+40,Research & Development,3319,No,Low
+45,Research & Development,19202,No,High
+31,Research & Development,13675,No,High
+33,Research & Development,2911,No,Low
+34,Research & Development,5957,No,Low
+37,Research & Development,3920,No,Low
+45,Research & Development,6434,No,Low
+37,Research & Development,10048,Yes,High
+39,Research & Development,10938,No,High
+42,Research & Development,6545,No,Low
+42,Research & Development,2593,No,Low
+40,Research & Development,19436,No,High
+51,Research & Development,2723,No,Low
+31,Research & Development,3479,Yes,Low
+32,Research & Development,2794,No,Low
+38,Sales,5249,No,Low
+32,Research & Development,2176,No,Low
+46,Sales,16872,No,High
+31,Research & Development,5582,No,Low
+45,Research & Development,13496,No,High
+36,Research & Development,3210,No,Low
+55,Research & Development,19045,No,High
+47,Research & Development,11849,Yes,High
+37,Sales,6502,No,Low
+37,Research & Development,13603,No,High
+35,Research & Development,11996,No,High
+38,Sales,5605,No,Low
+50,Research & Development,19144,No,High
+53,Research & Development,17584,No,High
+42,Sales,4907,No,Low
+55,Research & Development,5415,No,Low
+37,Research & Development,2115,No,Low
+44,Research & Development,3161,Yes,Low
+38,Research & Development,5745,No,Low
+49,Research & Development,18665,No,High
+36,Research & Development,4485,No,Low
+31,Sales,2789,No,Low
+37,Research & Development,2326,No,Low
+42,Sales,13525,No,High
+35,Sales,8020,No,Low
+36,Research & Development,3688,No,Low
+51,Research & Development,5482,No,Low
+41,Sales,16015,No,High
+31,Sales,6929,No,Low
+39,Research & Development,9613,No,Low
+36,Research & Development,5674,No,Low
+32,Sales,5484,No,Low
+38,Research & Development,12061,No,High
+58,Research & Development,5660,No,Low
+31,Research & Development,4821,No,Low
+31,Human Resources,6410,No,Low
+45,Research & Development,5210,No,Low
+31,Research & Development,2695,No,Low
+33,Research & Development,11878,No,High
+39,Research & Development,17068,No,High
+43,Research & Development,2455,No,Low
+49,Research & Development,13964,No,High
+52,Research & Development,4941,Yes,Low
+32,Sales,5228,No,Low
+31,Sales,7547,No,Low
+32,Research & Development,5055,No,Low
+31,Research & Development,8943,No,Low
+39,Research & Development,19272,No,High
+39,Sales,5238,Yes,Low
+33,Sales,4682,No,Low
+47,Research & Development,18300,No,High
+43,Research & Development,5257,No,Low
+54,Research & Development,4869,No,Low
+43,Research & Development,9985,No,Low
+45,Research & Development,3697,No,Low
+40,Sales,7457,No,Low
+37,Research & Development,6347,No,Low
+38,Research & Development,11510,No,High
+31,Research & Development,7143,No,Low
+35,Research & Development,8095,No,Low
+41,Research & Development,6032,No,Low
+47,Sales,2976,No,Low
+42,Research & Development,15992,No,High
+42,Human Resources,2696,No,Low
+32,Research & Development,2370,No,Low
+48,Sales,12504,No,High
+37,Research & Development,5974,No,Low
+42,Research & Development,6781,No,Low
+36,Sales,6653,No,Low
+36,Sales,9699,No,Low
+57,Research & Development,6755,No,Low
+40,Research & Development,2213,No,Low
+33,Sales,2851,Yes,Low
+37,Research & Development,3452,No,Low
+46,Research & Development,5258,No,Low
+41,Sales,9355,Yes,Low
+50,Research & Development,10496,No,High
+40,Sales,6380,Yes,Low
+31,Research & Development,2657,No,Low
+35,Research & Development,6540,No,Low
+49,Research & Development,10965,No,High
+51,Sales,4936,No,Low
+36,Research & Development,2543,No,Low
+34,Sales,5304,Yes,Low
+55,Research & Development,16659,No,High
+36,Sales,7596,No,Low
+37,Research & Development,3034,No,Low
+40,Sales,5715,No,Low
+42,Research & Development,2576,No,Low
+37,Research & Development,4197,No,Low
+43,Research & Development,14336,No,High
+40,Research & Development,3448,No,Low
+54,Research & Development,19406,No,High
+34,Sales,6538,No,Low
+31,Research & Development,4306,No,Low
+43,Research & Development,2258,No,Low
+43,Research & Development,4522,No,Low
+37,Research & Development,4449,No,Low
+31,Research & Development,2218,No,Low
+39,Research & Development,19197,No,High
+56,Sales,13212,No,High
+41,Sales,8392,No,Low
+52,Research & Development,7969,No,Low
+45,Research & Development,2654,No,Low
+52,Research & Development,16555,No,High
+42,Research & Development,4556,No,Low
+60,Research & Development,19566,No,High
+46,Research & Development,4810,No,Low
+42,Research & Development,4523,No,Low
+34,Sales,2351,Yes,Low
+38,Research & Development,1702,No,Low
+40,Sales,18041,No,High
+57,Sales,14118,No,High
+50,Research & Development,17046,No,High
+60,Sales,10266,No,High
+47,Research & Development,5070,No,Low
+46,Research & Development,17861,No,High
+35,Research & Development,4230,No,Low
+54,Research & Development,3780,No,Low
+34,Research & Development,2768,No,Low
+46,Sales,9071,No,Low
+31,Research & Development,10648,No,High
+33,Research & Development,13610,Yes,High
+33,Research & Development,3408,Yes,Low
+35,Research & Development,7632,No,Low
+31,Research & Development,9824,Yes,Low
+34,Human Resources,9950,Yes,Low
+42,Research & Development,2093,No,Low
+36,Sales,9980,No,Low
+48,Sales,4051,No,Low
+55,Sales,16835,No,High
+41,Sales,6230,No,Low
+35,Sales,4717,No,Low
+40,Research & Development,13237,No,High
+39,Research & Development,3755,No,Low
+31,Sales,6582,No,Low
+42,Research & Development,7406,No,Low
+45,Sales,4805,No,Low
+33,Research & Development,16184,No,High
+31,Sales,11557,No,High
+40,Sales,10932,No,High
+41,Research & Development,6811,No,Low
+35,Sales,4859,No,Low
+34,Sales,5337,No,Low
+37,Research & Development,7491,No,Low
+46,Research & Development,10527,No,High
+41,Sales,16595,No,High
+37,Sales,8834,No,Low
+52,Research & Development,5577,No,Low
+32,Sales,4707,Yes,Low
+38,Research & Development,9824,No,Low
+37,Research & Development,6447,No,Low
+49,Research & Development,19502,No,High
+50,Human Resources,18200,No,High
+34,Research & Development,3622,No,Low
+31,Sales,4233,Yes,Low
+35,Research & Development,3681,No,Low
+31,Sales,5460,No,Low
+37,Sales,9602,No,Low
+42,Research & Development,4089,No,Low
+43,Research & Development,16627,No,High
+38,Research & Development,2619,No,Low
+43,Research & Development,5679,No,Low
+48,Research & Development,15402,No,High
+44,Human Resources,5985,No,Low
+34,Sales,2579,No,Low
+44,Research & Development,19513,No,High
+33,Sales,7104,No,Low
+32,Research & Development,6322,No,Low
+53,Sales,8381,No,Low
+34,Research & Development,2691,No,Low
+45,Sales,4286,Yes,Low
+37,Research & Development,9434,No,Low
+35,Research & Development,6646,No,Low
+33,Research & Development,7725,No,Low
+54,Human Resources,10725,No,High
+36,Research & Development,8847,No,Low
+33,Research & Development,3348,Yes,Low
+35,Research & Development,1281,No,Low
+38,Sales,4028,No,Low
+48,Sales,8120,No,Low
+37,Research & Development,4680,No,Low
+50,Research & Development,3221,No,Low
+34,Research & Development,8621,No,Low
+39,Research & Development,4553,No,Low
+32,Sales,5396,No,Low
+50,Sales,6796,Yes,Low
+38,Research & Development,7625,No,Low
+32,Research & Development,11159,No,High
+47,Sales,4960,No,Low
+40,Sales,10475,No,High
+53,Research & Development,14814,No,High
+41,Human Resources,19141,No,High
+60,Sales,5405,No,Low
+41,Human Resources,19189,No,High
+50,Sales,3875,No,Low
+36,Research & Development,11713,No,High
+38,Research & Development,7861,No,Low
+44,Research & Development,3708,No,Low
+47,Sales,13770,No,High
+42,Research & Development,2759,Yes,Low
+43,Sales,6804,No,Low
+34,Research & Development,6142,No,Low
+39,Human Resources,6389,No,Low
+56,Research & Development,11103,No,High
+40,Research & Development,2342,No,Low
+53,Research & Development,2450,No,Low
+35,Research & Development,5093,No,Low
+32,Research & Development,5309,No,Low
+38,Research & Development,3057,No,Low
+34,Research & Development,5121,No,Low
+52,Sales,16856,No,High
+33,Research & Development,2686,Yes,Low
+45,Sales,6632,No,Low
+47,Sales,6397,Yes,Low
+34,Sales,6274,No,Low
+55,Research & Development,19859,Yes,High
+36,Sales,7587,No,Low
+52,Research & Development,4258,No,Low
+34,Research & Development,3280,No,Low
+54,Research & Development,5485,No,Low
+37,Research & Development,2782,No,Low
+38,Research & Development,5980,No,Low
+34,Research & Development,4381,No,Low
+35,Sales,2572,No,Low
+40,Research & Development,4244,No,Low
+34,Sales,6500,No,Low
+42,Research & Development,18430,No,High
+52,Research & Development,3149,No,Low
+50,Research & Development,17639,No,High
+33,Research & Development,11691,No,High
+33,Sales,5324,Yes,Low
+47,Research & Development,16752,No,High
+36,Research & Development,5228,No,Low
+58,Research & Development,19246,Yes,High
+35,Research & Development,2506,No,Low
+42,Research & Development,6062,No,Low
+36,Human Resources,2143,No,Low
+32,Research & Development,6162,No,Low
+40,Research & Development,5094,No,Low
+45,Research & Development,2274,No,Low
+42,Research & Development,4434,No,Low
+38,Research & Development,6288,No,Low
+34,Research & Development,2553,No,Low
+49,Sales,7654,Yes,Low
+55,Sales,5160,Yes,Low
+43,Research & Development,17159,No,High
+35,Research & Development,10221,No,High
+34,Human Resources,3737,No,Low
+51,Sales,16307,No,High
+44,Research & Development,5933,No,Low
+33,Sales,4037,No,Low
+35,Research & Development,2559,No,Low
+36,Sales,6201,No,Low
+32,Sales,4403,No,Low
+53,Sales,10934,No,High
+45,Sales,10761,No,High
+32,Research & Development,5175,No,Low
+52,Research & Development,13826,No,High
+37,Sales,6334,No,Low
+44,Research & Development,2818,No,Low
+42,Research & Development,2515,No,Low
+36,Human Resources,2342,No,Low
+35,Research & Development,10685,No,High
+35,Research & Development,2022,Yes,Low
+32,Research & Development,2314,No,Low
+49,Research & Development,3580,No,Low
+32,Sales,6524,No,Low
+38,Sales,2899,No,Low
+42,Research & Development,5231,No,Low
+31,Research & Development,2356,No,Low
+53,Sales,11836,No,High
+35,Research & Development,10903,No,High
+37,Sales,2973,No,Low
+53,Research & Development,14275,No,High
+43,Research & Development,5562,No,Low
+47,Sales,4537,No,Low
+37,Sales,7642,No,Low
+50,Research & Development,17924,No,High
+39,Human Resources,5204,No,Low
+33,Human Resources,2277,No,Low
+32,Research & Development,2795,Yes,Low
+44,Research & Development,2559,No,Low
+58,Research & Development,2380,Yes,Low
+43,Research & Development,4765,No,Low
+36,Research & Development,6586,No,Low
+47,Sales,3294,No,Low
+41,Research & Development,2778,Yes,Low
+39,Research & Development,2404,Yes,Low
+34,Research & Development,2008,No,Low
+42,Sales,6244,No,Low
+33,Research & Development,2799,No,Low
+58,Research & Development,10552,No,High
+31,Sales,2329,No,Low
+35,Research & Development,4014,No,Low
+49,Research & Development,7403,No,Low
+48,Research & Development,2259,No,Low
+31,Sales,6932,No,Low
+36,Research & Development,4678,No,Low
+38,Research & Development,13582,No,High
+32,Research & Development,2332,No,Low
+40,Sales,9705,No,Low
+41,Research & Development,4721,No,Low
+36,Research & Development,2519,No,Low
+31,Research & Development,5855,No,Low
+40,Research & Development,3617,No,Low
+32,Research & Development,6725,No,Low
+36,Sales,10325,Yes,High
+33,Research & Development,6949,No,Low
+37,Sales,10609,Yes,High
+45,Research & Development,4447,No,Low
+35,Sales,4601,No,Low
+52,Research & Development,17099,No,High
+58,Research & Development,2479,Yes,Low
+53,Sales,14852,No,High
+38,Sales,5666,No,Low
+35,Sales,7823,No,Low
+39,Sales,7880,No,Low
+40,Sales,13194,Yes,High
+47,Research & Development,5067,No,Low
+36,Sales,5079,No,Low
+31,Research & Development,2321,Yes,Low
+33,Sales,17444,No,High
+33,Research & Development,3452,No,Low
+45,Research & Development,2270,No,Low
+50,Research & Development,17399,No,High
+33,Research & Development,5488,No,Low
+41,Research & Development,19419,No,High
+45,Research & Development,3633,No,Low
+47,Sales,4163,No,Low
+50,Research & Development,13973,No,High
+38,Research & Development,2684,No,Low
+46,Research & Development,10845,No,High
+35,Research & Development,3743,Yes,Low
+31,Research & Development,4148,No,Low
+54,Research & Development,10739,No,High
+35,Research & Development,10388,No,High
+48,Research & Development,4240,No,Low
+48,Research & Development,10999,No,High
+41,Research & Development,5003,No,Low
+39,Research & Development,12742,No,High
+35,Research & Development,3917,No,Low
+42,Sales,18303,No,High
+50,Research & Development,2380,No,Low
+59,Research & Development,13726,No,High
+37,Research & Development,4777,Yes,Low
+55,Research & Development,6385,No,Low
+41,Research & Development,19973,No,High
+38,Sales,6861,No,Low
+52,Sales,19845,Yes,High
+44,Sales,13320,No,High
+50,Sales,6347,No,Low
+36,Research & Development,2743,Yes,Low
+39,Research & Development,10880,No,High
+33,Sales,2342,No,Low
+45,Sales,17650,No,High
+32,Research & Development,4025,No,Low
+34,Sales,9725,No,Low
+59,Sales,11904,No,High
+45,Human Resources,2177,No,Low
+53,Sales,7525,No,Low
+36,Research & Development,4834,Yes,Low
+34,Sales,2220,No,Low
+38,Research & Development,2821,No,Low
+50,Research & Development,19237,No,High
+37,Research & Development,4107,No,Low
+40,Sales,8396,No,Low
+46,Research & Development,19627,No,High
+54,Sales,10686,No,High
+56,Research & Development,2942,No,Low
+36,Research & Development,8858,No,Low
+55,Research & Development,16756,No,High
+43,Sales,10798,No,High
+46,Research & Development,4615,No,Low
+51,Research & Development,2461,Yes,Low
+41,Research & Development,3376,No,Low
+38,Research & Development,8823,No,Low
+40,Research & Development,10322,No,High
+55,Research & Development,10976,No,High
+44,Human Resources,10482,Yes,High
+33,Research & Development,7119,No,Low
+35,Sales,9582,Yes,Low
+33,Research & Development,4508,Yes,Low
+34,Research & Development,7756,No,Low
+37,Sales,6694,No,Low
+33,Research & Development,2313,Yes,Low
+42,Research & Development,17665,No,High
+50,Sales,4728,Yes,Low
+33,Sales,4302,No,Low
+34,Research & Development,2979,No,Low
+48,Research & Development,16885,No,High
+45,Sales,5593,No,Low
+52,Research & Development,10445,No,High
+38,Sales,8740,No,Low
+46,Sales,17465,No,High
+38,Sales,7351,No,Low
+43,Research & Development,10820,No,High
+39,Research & Development,12169,Yes,High
+40,Research & Development,19626,No,High
+39,Research & Development,6782,No,Low
+36,Research & Development,7779,No,Low
+31,Sales,2791,No,Low
+35,Sales,4968,No,Low
+49,Sales,13120,No,High
+34,Research & Development,4033,No,Low
+42,Research & Development,4272,No,Low
+38,Human Resources,2844,No,Low
+33,Sales,8224,Yes,Low
+41,Research & Development,4766,No,Low
+31,Research & Development,2610,Yes,Low
+37,Research & Development,5731,No,Low
+34,Sales,5714,No,Low
+35,Human Resources,4323,No,Low
+40,Research & Development,13499,No,High
+42,Sales,13758,Yes,High
+42,Sales,5155,No,Low
+35,Research & Development,2258,No,Low
+40,Research & Development,4422,No,Low
+35,Research & Development,10274,No,High
+34,Research & Development,5343,No,Low
+35,Research & Development,2376,No,Low
+43,Sales,5346,Yes,Low
+32,Sales,2827,No,Low
+56,Research & Development,19943,No,High
+45,Research & Development,4477,No,Low
+37,Research & Development,6474,No,Low
+44,Research & Development,2936,Yes,Low
+53,Research & Development,18606,No,High
+46,Sales,17048,No,High
+44,Research & Development,2290,No,Low
+33,Human Resources,3600,No,Low
+41,Research & Development,2107,Yes,Low
+40,Sales,4327,No,Low
+50,Research & Development,17856,No,High
+46,Research & Development,19081,No,High
+35,Sales,8966,No,Low
+33,Sales,4539,No,Low
+36,Research & Development,2741,No,Low
+44,Research & Development,4541,No,Low
+46,Research & Development,7379,No,Low
+42,Human Resources,6272,No,Low
+60,Sales,5220,No,Low
+32,Research & Development,2743,No,Low
+32,Research & Development,4998,No,Low
+36,Research & Development,10252,No,High
+33,Research & Development,2781,No,Low
+40,Sales,6852,No,Low
+42,Research & Development,13191,No,High
+35,Sales,10377,No,High
+54,Research & Development,10502,No,High
+44,Research & Development,2011,No,Low
+54,Research & Development,17779,No,High
+31,Research & Development,6833,No,Low
+31,Research & Development,6812,No,Low
+59,Sales,5171,No,Low
+43,Research & Development,19740,No,High
+49,Research & Development,18711,No,High
+36,Research & Development,3692,No,Low
+48,Research & Development,2559,No,Low
+48,Research & Development,18265,No,High
+34,Research & Development,2585,No,Low
+44,Sales,18213,No,High
+33,Sales,8380,No,Low
+45,Sales,18824,Yes,High
+55,Research & Development,13577,No,High
+46,Sales,18789,No,High
+34,Sales,4538,No,Low
+51,Sales,19847,No,High
+59,Research & Development,10512,No,High
+34,Research & Development,4444,No,Low
+44,Research & Development,19190,No,High
+34,Human Resources,4490,No,Low
+35,Research & Development,3506,No,Low
+42,Research & Development,2372,No,Low
+43,Sales,10231,No,High
+36,Research & Development,5410,No,Low
+44,Research & Development,7978,Yes,Low
+51,Research & Development,2838,No,Low
+32,Sales,6209,No,Low
+45,Research & Development,18061,No,High
+39,Research & Development,17123,No,High
+58,Research & Development,2372,No,Low
+32,Research & Development,4883,Yes,Low
+39,Research & Development,3904,Yes,Low
+36,Research & Development,7094,No,Low
+46,Human Resources,3423,No,Low
+50,Research & Development,16880,No,High
+40,Sales,9094,Yes,Low
+52,Sales,8446,Yes,Low
+39,Research & Development,4534,No,Low
+31,Sales,9852,No,Low
+41,Sales,6151,No,Low
+31,Sales,2302,Yes,Low
+44,Research & Development,2362,Yes,Low
+42,Research & Development,17861,No,High
+55,Research & Development,19187,No,High
+56,Human Resources,19717,No,High
+40,Research & Development,3544,No,Low
+34,Research & Development,8500,No,Low
+40,Research & Development,4661,No,Low
+41,Sales,4103,No,Low
+35,Research & Development,4249,No,Low
+51,Human Resources,14026,No,High
+38,Sales,6893,No,Low
+34,Sales,6125,No,Low
+58,Research & Development,10008,Yes,High
+40,Research & Development,2387,No,Low
+36,Sales,4639,No,Low
+48,Research & Development,7898,No,Low
+51,Research & Development,13142,No,High
+35,Research & Development,5363,No,Low
+55,Sales,13695,Yes,High
+56,Research & Development,13402,No,High
+34,Research & Development,2029,No,Low
+40,Research & Development,6377,No,Low
+34,Research & Development,5429,No,Low
+31,Sales,2785,Yes,Low
+35,Sales,4614,Yes,Low
+38,Research & Development,2610,No,Low
+34,Research & Development,6687,No,Low
+31,Research & Development,6179,Yes,Low
+39,Sales,6120,No,Low
+51,Sales,10596,No,High
+41,Research & Development,5467,No,Low
+37,Research & Development,2996,No,Low
+33,Sales,9998,No,Low
+32,Sales,4078,No,Low
+39,Research & Development,10920,No,High
+52,Research & Development,13247,No,High
+43,Research & Development,4081,No,Low
+42,Human Resources,16799,No,High
+52,Research & Development,2950,No,Low
+37,Research & Development,3629,No,Low
+35,Research & Development,9362,No,Low
+49,Research & Development,4284,Yes,Low
+54,Research & Development,17328,No,High
+58,Research & Development,19701,No,High
+55,Research & Development,14732,No,High
+36,Sales,9278,No,Low
+31,Sales,1359,Yes,Low
+31,Research & Development,16422,No,High
+34,Research & Development,2996,No,Low
+31,Research & Development,1261,Yes,Low
+36,Research & Development,5810,No,Low
+36,Sales,5647,No,Low
+47,Research & Development,3420,No,Low
+37,Research & Development,3500,No,Low
+56,Research & Development,2066,No,Low
+47,Research & Development,17169,No,High
+32,Sales,9204,No,Low
+34,Research & Development,3294,No,Low
+41,Research & Development,2127,No,Low
+40,Research & Development,3975,No,Low
+31,Sales,10793,No,High
+46,Sales,10096,Yes,High
+39,Research & Development,3646,Yes,Low
+31,Research & Development,7446,Yes,Low
+45,Research & Development,10851,No,High
+31,Human Resources,2109,No,Low
+31,Research & Development,3722,Yes,Low
+45,Research & Development,9380,No,Low
+48,Sales,5486,No,Low
+34,Human Resources,2742,Yes,Low
+40,Research & Development,13757,No,High
+44,Research & Development,3162,No,Low
+53,Research & Development,16598,No,High
+49,Research & Development,6651,No,Low
+40,Research & Development,2345,No,Low
+44,Research & Development,3420,No,Low
+33,Sales,4373,No,Low
+34,Sales,4759,No,Low
+42,Research & Development,3673,No,Low
+44,Sales,4768,No,Low
+57,Research & Development,4900,No,Low
+49,Research & Development,10466,No,High
+34,Research & Development,17007,No,High
+34,Sales,4599,Yes,Low
+35,Sales,2404,No,Low
+44,Research & Development,10209,No,High
+55,Research & Development,4035,No,Low
+33,Research & Development,3838,No,Low
+47,Sales,4591,No,Low
+49,Research & Development,4789,No,Low
+33,Research & Development,6388,No,Low
+32,Research & Development,11244,No,High
+54,Research & Development,16032,No,High
+44,Research & Development,16328,No,High
+39,Research & Development,8376,No,Low
+46,Sales,16606,No,High
+35,Research & Development,8606,No,Low
+40,Research & Development,2018,Yes,Low
+34,Sales,7083,No,Low
+31,Research & Development,4084,Yes,Low
+50,Research & Development,14411,No,High
+34,Sales,2308,No,Low
+42,Research & Development,4841,No,Low
+37,Research & Development,4285,No,Low
+33,Research & Development,4320,No,Low
+45,Research & Development,2132,No,Low
+42,Research & Development,10124,No,High
+40,Sales,5473,No,Low
+33,Research & Development,5207,No,Low
+40,Human Resources,16437,No,High
+40,Research & Development,4069,No,Low
+45,Research & Development,7441,No,Low
+35,Sales,2430,No,Low
+32,Research & Development,5878,No,Low
+36,Sales,2644,No,Low
+48,Sales,6439,No,Low
+33,Sales,6392,No,Low
+38,Human Resources,6077,No,Low
+35,Research & Development,2450,No,Low
+35,Research & Development,2074,Yes,Low
+53,Research & Development,10169,Yes,High
+38,Research & Development,4855,Yes,Low
+32,Research & Development,4087,No,Low
+48,Research & Development,2367,No,Low
+34,Research & Development,2972,No,Low
+55,Sales,19586,No,High
+34,Research & Development,5484,No,Low
+38,Sales,9924,No,Low
+38,Sales,4198,No,Low
+36,Sales,6815,No,Low
+35,Research & Development,6142,No,Low
+39,Sales,8237,No,Low
+50,Sales,19331,No,High
+36,Research & Development,5562,No,Low
+42,Research & Development,19613,No,High
+35,Research & Development,3407,No,Low
+34,Research & Development,5063,No,Low
+40,Sales,4639,No,Low
+43,Research & Development,4876,No,Low
+35,Research & Development,2690,No,Low
+46,Sales,17567,No,High
+50,Research & Development,11245,No,High
+32,Research & Development,3312,No,Low
+44,Research & Development,19049,No,High
+45,Research & Development,5769,No,Low
+45,Sales,4385,No,Low
+31,Sales,5332,No,Low
+36,Research & Development,4663,No,Low
+34,Research & Development,4724,No,Low
+49,Research & Development,3211,No,Low
+39,Research & Development,5377,No,Low
+35,Research & Development,5208,No,Low
+47,Human Resources,19658,No,High
+39,Research & Development,3069,No,Low
+40,Research & Development,10435,No,High
+35,Research & Development,4148,No,Low
+37,Research & Development,5768,No,Low
+39,Research & Development,5042,No,Low
+45,Research & Development,5770,No,Low
+38,Research & Development,7756,No,Low
+35,Sales,10306,Yes,High
+37,Research & Development,3936,No,Low
+40,Research & Development,7945,No,Low
+44,Human Resources,5743,No,Low
+48,Research & Development,15202,No,High
+35,Sales,5440,Yes,Low
+40,Research & Development,2166,Yes,Low
+36,Research & Development,8008,No,Low
+39,Research & Development,5295,No,Low
+49,Research & Development,16413,No,High
+50,Research & Development,13269,No,High
+34,Research & Development,5433,No,Low
+36,Research & Development,2013,No,Low
+49,Research & Development,13966,No,High
+36,Research & Development,4374,No,Low
+36,Research & Development,6842,No,Low
+54,Research & Development,17426,No,High
+43,Research & Development,17603,No,High
+35,Sales,4581,Yes,Low
+38,Research & Development,4735,No,Low
+33,Sales,5505,No,Low
+32,Research & Development,5470,No,Low
+31,Sales,5476,No,Low
+49,Research & Development,2587,No,Low
+38,Research & Development,2440,No,Low
+47,Sales,15972,No,High
+49,Research & Development,15379,No,High
+41,Sales,7082,No,Low
+33,Sales,5368,No,Low
+36,Research & Development,5347,No,Low
+44,Human Resources,3195,No,Low
+38,Research & Development,3306,No,Low
+53,Research & Development,7005,No,Low
+48,Sales,2655,Yes,Low
+32,Research & Development,1393,Yes,Low
+55,Research & Development,3537,No,Low
+34,Research & Development,3986,No,Low
+60,Research & Development,10883,No,High
+33,Research & Development,2028,No,Low
+37,Sales,9525,No,Low
+34,Research & Development,2929,No,Low
+44,Research & Development,7879,No,Low
+35,Research & Development,4930,No,Low
+43,Sales,7847,No,Low
+41,Sales,9241,No,Low
+36,Sales,4502,No,Low
+45,Research & Development,10748,No,High
+47,Sales,12936,Yes,High
+45,Research & Development,16704,No,High
+32,Research & Development,3433,No,Low
+31,Research & Development,3477,No,Low
+41,Human Resources,6430,No,Low
+40,Research & Development,6516,No,Low
+46,Research & Development,5562,No,Low
+35,Research & Development,6883,No,Low
+47,Sales,4978,No,Low
+46,Sales,10368,No,High
+36,Sales,6134,Yes,Low
+32,Sales,6735,Yes,Low
+31,Research & Development,5238,No,Low
+39,Research & Development,6472,No,Low
+32,Sales,9610,No,Low
+40,Sales,19833,No,High
+45,Human Resources,9756,No,Low
+31,Sales,8346,No,Low
+34,Research & Development,2932,No,Low
+33,Sales,5147,No,Low
+49,Sales,4507,No,Low
+33,Sales,8564,Yes,Low
+38,Research & Development,2468,No,Low
+31,Sales,8161,Yes,Low
+32,Research & Development,2718,No,Low
+38,Research & Development,5811,No,Low
+43,Research & Development,2437,Yes,Low
+42,Research & Development,2766,No,Low
+55,Research & Development,19038,No,High
+33,Research & Development,3055,No,Low
+41,Research & Development,2289,No,Low
+34,Sales,4001,No,Low
+53,Research & Development,12965,No,High
+43,Human Resources,3539,No,Low
+34,Sales,6029,No,Low
+38,Research & Development,3702,No,Low
+31,Sales,5468,No,Low
+51,Research & Development,13116,No,High
+37,Sales,4189,No,Low
+46,Research & Development,19328,No,High
+36,Research & Development,8321,No,Low
+44,Research & Development,2342,Yes,Low
+37,Human Resources,4071,No,Low
+35,Sales,5813,Yes,Low
+33,Research & Development,3143,No,Low
+39,Research & Development,13464,No,High
+46,Sales,7991,No,Low
+40,Research & Development,3377,No,Low
+42,Research & Development,5538,No,Low
+35,Research & Development,5762,No,Low
+38,Human Resources,2592,No,Low
+34,Research & Development,5346,Yes,Low
+37,Research & Development,4213,Yes,Low
+39,Sales,4127,No,Low
+43,Research & Development,2438,No,Low
+41,Research & Development,6870,No,Low
+41,Sales,10447,No,High
+46,Research & Development,8926,Yes,Low
+40,Research & Development,6513,No,Low
+34,Sales,6799,No,Low
+58,Sales,16291,No,High
+35,Research & Development,2705,No,Low
+47,Research & Development,10333,No,High
+40,Research & Development,4448,No,Low
+54,Research & Development,6854,No,Low
+31,Sales,9637,No,Low
+38,Sales,5405,No,Low
+58,Research & Development,15787,No,High
+31,Human Resources,2956,Yes,Low
+45,Sales,5154,No,Low
+36,Research & Development,6962,No,Low
+43,Sales,5675,No,Low
+32,Sales,4648,No,Low
+42,Research & Development,2936,No,Low
+47,Research & Development,2105,No,Low
+46,Research & Development,8578,No,Low
+42,Research & Development,3968,No,Low
+32,Sales,9907,Yes,Low
+46,Sales,13225,No,High
+43,Research & Development,19392,No,High
+48,Research & Development,19665,No,High
+46,Sales,7314,Yes,Low
+39,Research & Development,3902,No,Low
+55,Research & Development,2662,No,Low
+36,Sales,5673,No,Low
+31,Research & Development,4197,No,Low
+34,Sales,9713,No,Low
+37,Research & Development,4284,No,Low
+35,Research & Development,4788,No,Low
+45,Research & Development,5906,No,Low
+36,Human Resources,3886,No,Low
+40,Research & Development,16823,No,High
+48,Research & Development,17174,No,High
+44,Research & Development,5033,No,Low
+34,Research & Development,2307,Yes,Low
+56,Research & Development,2587,Yes,Low
+36,Sales,5507,No,Low
+41,Sales,4393,No,Low
+42,Research & Development,13348,No,High
+31,Sales,6583,No,Low
+34,Sales,8103,No,Low
+31,Research & Development,3978,No,Low
+45,Research & Development,5399,No,Low
+33,Sales,5487,No,Low
+39,Sales,5736,No,Low
+34,Research & Development,5747,No,Low
+47,Research & Development,5467,No,Low
+56,Sales,5380,No,Low
+39,Research & Development,5151,No,Low
+38,Research & Development,2133,No,Low
+58,Sales,17875,No,High
+32,Research & Development,2432,Yes,Low
+38,Research & Development,4771,No,Low
+49,Research & Development,19161,No,High
+42,Sales,5087,No,Low
+35,Sales,5561,No,Low
+31,Research & Development,3065,No,Low
+36,Research & Development,2810,No,Low
+34,Sales,9888,No,Low
+34,Sales,8628,No,Low
+32,Research & Development,6667,No,Low
+31,Research & Development,5003,No,Low
+38,Sales,2858,No,Low
+35,Sales,5204,No,Low
+32,Research & Development,9679,No,Low
+31,Sales,5617,Yes,Low
+53,Sales,10448,Yes,High
+54,Research & Development,2897,No,Low
+33,Research & Development,5968,No,Low
+43,Research & Development,7510,No,Low
+38,Human Resources,2991,No,Low
+55,Human Resources,19636,No,High
+31,Research & Development,1129,No,Low
+39,Sales,13341,No,High
+42,Research & Development,4332,No,Low
+31,Research & Development,11031,No,High
+54,Research & Development,4440,No,Low
+40,Research & Development,6323,No,Low
+40,Sales,5677,No,Low
+47,Research & Development,8633,No,Low
+33,Research & Development,2008,No,Low
+38,Sales,4440,No,Low
+31,Sales,3067,No,Low
+38,Research & Development,5321,No,Low
+42,Research & Development,5410,No,Low
+41,Research & Development,2782,No,Low
+47,Research & Development,11957,No,High
+35,Research & Development,2660,No,Low
+35,Research & Development,5098,No,Low
+33,Research & Development,4878,No,Low
+32,Research & Development,2837,No,Low
+40,Research & Development,2406,No,Low
+32,Sales,2269,No,Low
+39,Research & Development,4108,No,Low
+38,Research & Development,13206,No,High
+32,Sales,10422,No,High
+37,Research & Development,13744,No,High
+52,Sales,3482,No,Low
+44,Research & Development,2436,No,Low
+39,Research & Development,19431,No,High
+36,Sales,7644,No,Low
+36,Research & Development,5131,No,Low
+56,Research & Development,6306,No,Low
+42,Research & Development,18880,No,High
+56,Research & Development,2339,Yes,Low
+41,Research & Development,13570,No,High
+34,Sales,6712,No,Low
+36,Sales,5406,No,Low
+41,Sales,8938,No,Low
+32,Research & Development,2439,No,Low
+35,Human Resources,8837,No,Low
+38,Sales,5343,No,Low
+50,Sales,6728,Yes,Low
+36,Sales,6652,No,Low
+45,Sales,4850,No,Low
+40,Research & Development,2809,No,Low
+35,Research & Development,5689,No,Low
+40,Research & Development,2001,No,Low
+35,Research & Development,2977,No,Low
+50,Sales,10854,Yes,High
+39,Sales,12031,No,High
+31,Research & Development,9936,No,Low
+36,Research & Development,2571,No,Low
+39,Research & Development,9991,No,Low
+49,Sales,5390,No,Low
+34,Research & Development,4404,No,Low
